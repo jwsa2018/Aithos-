@@ -1,0 +1,4 @@
+# Preserve original line endings so published copies match the provenance manifest.
+artifacts/** -text
+data/** -text
+notebooks/original/** -text

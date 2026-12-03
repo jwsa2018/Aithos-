@@ -8,3 +8,10 @@
 *.user
 *.suo
 
+# Python AI development and generated outputs
+**/__pycache__/
+**/.pytest_cache/
+**/*.py[cod]
+/ai/.venv/
+/ai/outputs/
+

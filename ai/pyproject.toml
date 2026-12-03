@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aithos-ai"
+version = "0.1.0"
+description = "Reproducible Aithos telecommunications energy anomaly pipeline"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+  "joblib>=1.4,<2",
+  "numpy>=1.26,<3",
+  "pandas>=2.2,<3",
+  "scikit-learn==1.6.1",
+]
+
+[project.optional-dependencies]
+evaluation = ["matplotlib>=3.8,<4"]
+test = ["pytest>=8,<9"]
+
+[project.scripts]
+aithos-ai = "aithos_ai.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
