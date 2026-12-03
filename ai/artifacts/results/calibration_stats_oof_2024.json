@@ -1,0 +1,66 @@
+{
+    "COLD-01": {
+        "residual_mean": -0.2712710981425763,
+        "residual_std": 3.861911575319493,
+        "calibration_method": "TimeSeriesSplit",
+        "n_splits": 4,
+        "test_size": 45,
+        "oof_samples": 180
+    },
+    "COLD-02": {
+        "residual_mean": 0.03802587535930518,
+        "residual_std": 4.37010612243745,
+        "calibration_method": "TimeSeriesSplit",
+        "n_splits": 4,
+        "test_size": 45,
+        "oof_samples": 180
+    },
+    "HOT-01": {
+        "residual_mean": 0.5372340049358725,
+        "residual_std": 7.5810948555424105,
+        "calibration_method": "TimeSeriesSplit",
+        "n_splits": 4,
+        "test_size": 45,
+        "oof_samples": 180
+    },
+    "HOT-02": {
+        "residual_mean": 0.2778447854587669,
+        "residual_std": 6.742898169390826,
+        "calibration_method": "TimeSeriesSplit",
+        "n_splits": 4,
+        "test_size": 45,
+        "oof_samples": 180
+    },
+    "REMOTE-01": {
+        "residual_mean": 0.9404866957087721,
+        "residual_std": 6.92044966358927,
+        "calibration_method": "TimeSeriesSplit",
+        "n_splits": 4,
+        "test_size": 45,
+        "oof_samples": 180
+    },
+    "REMOTE-02": {
+        "residual_mean": 0.9056765132615406,
+        "residual_std": 5.788780434445882,
+        "calibration_method": "TimeSeriesSplit",
+        "n_splits": 4,
+        "test_size": 45,
+        "oof_samples": 180
+    },
+    "TRAFFIC-01": {
+        "residual_mean": 0.7871836414137655,
+        "residual_std": 7.602252663764547,
+        "calibration_method": "TimeSeriesSplit",
+        "n_splits": 4,
+        "test_size": 45,
+        "oof_samples": 180
+    },
+    "TRAFFIC-02": {
+        "residual_mean": -0.18944367159439307,
+        "residual_std": 6.740340853380159,
+        "calibration_method": "TimeSeriesSplit",
+        "n_splits": 4,
+        "test_size": 45,
+        "oof_samples": 180
+    }
+}
